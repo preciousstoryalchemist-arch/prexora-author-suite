@@ -1,0 +1,355 @@
+{
+  "nav": {
+    "about": "Über mich",
+    "services": "Leistungen",
+    "packages": "Pakete",
+    "process": "Ablauf",
+    "faq": "Fragen",
+    "contact": "Kontakt",
+    "review": "Kostenlose Prüfung"
+  },
+  "welcome": [
+    "WILLKOMMEN BEI PREXORA AUTHOR SUITE",
+    "GHOSTWRITING UND BUCHMARKETING",
+    "GUTE BÜCHER VERDIENEN ES, ENTDECKT ZU WERDEN"
+  ],
+  "hero": {
+    "eyebrow": "PREXORA AUTHOR SUITE / GHOSTWRITING UND BUCHMARKETING",
+    "line1": "Gute Bücher verdienen",
+    "line2": "es, entdeckt zu werden.",
+    "body": "Ich helfe Autorinnen und Autoren, ihre Bücher leichter auffindbar zu machen. Gemeinsam können wir Ihre Amazon-Seite überarbeiten, die Zielgruppe Ihres Buches schärfen und passenden Leserinnen und Lesern zeigen, was es lesenswert macht. Außerdem begleite ich Sie mit Ghostwriting und Manuskriptentwicklung, wenn Ihr Buch noch entsteht.",
+    "talk": "Sprechen wir über Ihr Buch",
+    "explore": "Leistungen ansehen",
+    "cover": "Good books deserve to be discovered.",
+    "coverLabel": "BOOK MARKETING"
+  },
+  "about": {
+    "eyebrow": "ÜBER MICH",
+    "title": "Hallo, ich bin Precious.",
+    "sub": "Die Geschichte gehört Ihnen. Ich helfe ihr, ihre Leser zu finden.",
+    "p1": "Ich begleite Autorinnen und Autoren von der ersten Idee bis zu dem Moment, in dem Leserinnen und Leser das fertige Buch entdecken. Dazu gehören Ghostwriting, Manuskriptentwicklung und Buchmarketing.",
+    "p2": "Zuerst höre ich zu. Danach recherchiere ich, was die Auffindbarkeit beeinflusst: Keywords, Kategorien, Beschreibungen, Metadaten und Ihren Online-Auftritt.",
+    "p3": "Aus meinen Erkenntnissen entwickle ich klare Prioritäten und erläutere die Gründe. Ich verspreche keine sofortigen Verkäufe. Ziel ist, Ihr Buch mit den passenden Leserinnen und Lesern zu verbinden.",
+    "founder": "Founder"
+  },
+  "services": {
+    "eyebrow": "LEISTUNGEN",
+    "title": "Von der ersten Idee bis zu den Lesern.",
+    "writing": "Schreiben und Publizieren",
+    "visibility": "Sichtbarkeit und Marketing",
+    "items": [
+      [
+        "Ghostwriting",
+        "Fiction and nonfiction, written in your voice. I work from your ideas, research and direction to shape a manuscript that feels like yours."
+      ],
+      [
+        "Manuscript development",
+        "From a rough idea or outline to a clear, strong draft. I help organise the material and build a structure that serves the book."
+      ],
+      [
+        "Amazon listing optimization",
+        "A thoughtful review of the elements readers see first, with practical improvements to the way your book is presented."
+      ],
+      [
+        "Keyword and category research",
+        "Research into the words and categories readers may use when looking for a book like yours."
+      ],
+      [
+        "Metadata optimization",
+        "A careful look at the information that helps describe and classify your book across its listing."
+      ],
+      [
+        "A+ Content",
+        "Enhanced Amazon page content that gives readers more context about your book and its themes."
+      ],
+      [
+        "Book positioning",
+        "Clear language around what your book offers, who it is for and where it sits in its subject or genre."
+      ],
+      [
+        "Digital visibility",
+        "A considered look at how your book appears online and where its presence could be clearer."
+      ]
+    ],
+    "note": "Clear packages, from a single listing review to ghostwriting and ongoing support.",
+    "view": "View packages"
+  },
+  "why": {
+    "eyebrow": "WARUM PREXORA",
+    "title": "Thoughtful work. Clear communication.",
+    "items": [
+      [
+        "Personal attention",
+        "I take time to understand the book and the person behind it."
+      ],
+      [
+        "Author-focused advice",
+        "Recommendations are shaped around your goals and your readers."
+      ],
+      [
+        "Respect for your voice",
+        "Your perspective stays at the centre of the work."
+      ],
+      [
+        "Clear communication",
+        "You know what I am working on and what comes next."
+      ],
+      [
+        "Attention to detail",
+        "I look closely at the small things that shape the whole."
+      ],
+      [
+        "Explained reasoning",
+        "I explain what I recommend and why."
+      ],
+      [
+        "Confidentiality",
+        "Your ideas and working drafts are treated with care."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "ABLAUF",
+    "title": "Vier Schritte zu einem klaren Plan.",
+    "steps": [
+      [
+        "Discovery call",
+        "A short conversation about your book, whether it is an idea, an outline or a finished manuscript."
+      ],
+      [
+        "Review and research",
+        "I look at the material, audience and details that matter to your project."
+      ],
+      [
+        "Strategy",
+        "You receive a written plan with clear priorities and practical next steps."
+      ],
+      [
+        "Support",
+        "I offer guidance as you put the plan into action, with honest feedback."
+      ]
+    ]
+  },
+  "review": {
+    "title": "Sie wissen nicht, wo Sie anfangen sollen?",
+    "body": "Senden Sie mir Ihren Amazon-Link. Ich erstelle eine kurze, kostenlose Prüfung mit drei konkreten Verbesserungsmöglichkeiten für diese Woche.",
+    "button": "Kostenlose Prüfung anfragen"
+  },
+  "compare": {
+    "title": "Allein weitermachen oder mit mir arbeiten",
+    "rows": [
+      "Keywords and categories",
+      "Listing description",
+      "Positioning",
+      "Author presence",
+      "Your time"
+    ],
+    "alone": "On your own",
+    "together": "With me"
+  },
+  "faq": {
+    "eyebrow": "GUT ZU WISSEN",
+    "title": "Häufig gestellte Fragen",
+    "items": [
+      [
+        "What if I only have an idea and no manuscript yet?",
+        "That’s a perfect place to start. I help authors shape an idea into a book concept, outline and full manuscript through ghostwriting and manuscript development."
+      ],
+      [
+        "Will the book still sound like me?",
+        "Yes. Ghostwriting and editing at PREXORA AUTHOR SUITE are built around your voice, ideas and vision. Your voice leads every stage."
+      ],
+      [
+        "Is my project kept confidential?",
+        "Confidentiality is a core part of how I work. Your ideas, drafts and finished work stay private."
+      ],
+      [
+        "Do you work on both fiction and nonfiction?",
+        "Yes, across many genres, from romance and thriller to memoir, business, leadership and educational books."
+      ],
+      [
+        "Can you help after the manuscript is finished?",
+        "Absolutely. I support formatting, publishing preparation, Amazon optimization, book marketing, promotion, trailers and audiobook production."
+      ],
+      [
+        "How do we get started?",
+        "Tell me about your book using the contact form below. Share where you are, whether it is an idea, outline or manuscript, and I’ll help you take the next step."
+      ]
+    ]
+  },
+  "contact": {
+    "eyebrow": "IHR PROJEKT",
+    "title": "Erzählen Sie mir von Ihrem Buch.",
+    "body": "Share a few details and I’ll get back to you about the best next step for your book. Every field helps me understand where you are and where you’d like to go.",
+    "bullets": [
+      "Personal, confidential collaboration",
+      "Fiction and nonfiction across many genres",
+      "From first idea to found by readers"
+    ],
+    "email": "EMAIL",
+    "hours": "WORKING HOURS",
+    "follow": "FOLLOW",
+    "hoursValue": "Mon to Sat · 9:00 to 18:00 (GMT)",
+    "reply": "I reply within one working day.",
+    "name": "Name",
+    "emailLabel": "E-Mail",
+    "project": "Projekttyp",
+    "genre": "Genre",
+    "stage": "Aktueller Stand",
+    "words": "Geschätzte Wortzahl",
+    "needed": "Gewünschte Leistungen",
+    "book": "Buchlink",
+    "description": "Projektbeschreibung",
+    "timeline": "Zeitplan",
+    "send": "Projekt senden",
+    "privacy": "Your details are only used to reply to you. Read my privacy policy.",
+    "robot": "Please confirm you are not a robot before sending.",
+    "captchaError": "The security check could not load. Please refresh the page or email me directly at prexoraauthorsuite@gmail.com.",
+    "success": "Vielen Dank. Ich antworte innerhalb eines Werktags.",
+    "error": "I could not send your message just now. Please try again or email me directly.",
+    "options": [
+      "Ghostwriting",
+      "Manuscript development",
+      "Amazon listing optimization",
+      "Book marketing and visibility",
+      "Free listing review",
+      "Not sure yet"
+    ],
+    "stages": [
+      "Just an idea",
+      "Outline ready",
+      "Manuscript in progress",
+      "Manuscript finished",
+      "Already published"
+    ],
+    "placeholders": {
+      "genre": "e.g. Memoir, Thriller, Business",
+      "words": "e.g. 60,000",
+      "needed": "e.g. Ghostwriting, Keyword research, A+ Content",
+      "book": "If your book is already on Amazon",
+      "description": "Tell me about your book, your goals and your readers.",
+      "timeline": "e.g. 3-6 months, or a target launch date"
+    }
+  },
+  "packages": {
+    "eyebrow": "PAKETE",
+    "title": "Klare Pakete. Ehrliche Unterstützung.",
+    "intro": "Choose the support that suits your book and where you are with it. If you’re not sure, send me your Amazon link for a free listing review. I’ll help you decide where to start.",
+    "quote": "Quote prepared for your book",
+    "items": [
+      [
+        "Listing Review",
+        "A focused review of your Amazon book page.",
+        [
+          "Review of title, subtitle and description",
+          "Keyword and category check",
+          "Metadata check",
+          "Written summary of priorities"
+        ]
+      ],
+      [
+        "Visibility Plan",
+        "A full plan to improve your book’s discoverability and positioning.",
+        [
+          "Everything in Listing Review",
+          "Rewritten book description",
+          "Keyword and category research",
+          "A+ Content recommendations",
+          "Positioning guidance",
+          "Strategy call"
+        ]
+      ],
+      [
+        "Ongoing Support",
+        "Continued guidance as you put the plan into action.",
+        [
+          "Everything in Visibility Plan",
+          "Regular check-ins",
+          "Listing updates and refinements",
+          "Progress notes",
+          "Priority email support"
+        ]
+      ],
+      [
+        "Ghostwriting and Manuscript Development",
+        "Your idea shaped into a finished book, in your voice.",
+        [
+          "Discovery conversation about your idea, voice and readers",
+          "Book concept and outline",
+          "Chapter-by-chapter drafting in your voice",
+          "Your review and approval at every stage"
+        ]
+      ]
+    ],
+    "request": "Angebot anfragen",
+    "included": "In jedem Paket enthalten",
+    "promises": [
+      "Honest advice",
+      "Clear written recommendations",
+      "Explained reasoning",
+      "No guarantees or false promises"
+    ],
+    "tailored": "Need something different? Get in touch for a tailored quote.",
+    "faqEyebrow": "BEFORE YOU CHOOSE",
+    "faqTitle": "Questions about packages",
+    "faqs": [
+      [
+        "How do I get a quote?",
+        "Tell me about your book and what you would like help with through the contact form. I will reply with a clear quote within one working day."
+      ],
+      [
+        "What if I am not sure which package is right?",
+        "Send me your Amazon link for a free listing review, and I will help you decide where to start."
+      ],
+      [
+        "How long does each package take?",
+        ""
+      ],
+      [
+        "Can I pay in instalments?",
+        ""
+      ],
+      [
+        "Which payment methods do you accept?",
+        ""
+      ],
+      [
+        "Is the free listing review really free?",
+        "Yes. Send me your Amazon link and I will do a short review. You will get three specific things you can improve this week, with no obligation."
+      ]
+    ]
+  },
+  "privacy": {
+    "eyebrow": "DATENSCHUTZ",
+    "title": "Ihre Angaben werden sorgfältig behandelt.",
+    "intro": "This policy explains what information I collect through the contact form and how I use it.",
+    "sections": [
+      [
+        "Information I collect",
+        "When you use the contact form, I collect your name, email address, book and project details, and the message you choose to send."
+      ],
+      [
+        "How I use your information",
+        "I use the information only to understand your enquiry and reply to you. I do not sell your information or share it with other organisations for their marketing."
+      ],
+      [
+        "How long I keep it",
+        "I keep enquiry information only for as long as needed to respond and manage the conversation, subject to any legal requirements."
+      ],
+      [
+        "Requesting deletion",
+        "You can ask me to delete your enquiry information by emailing prexoraauthorsuite@gmail.com."
+      ],
+      [
+        "Contact",
+        "If you have a question about this policy, email prexoraauthorsuite@gmail.com."
+      ]
+    ]
+  },
+  "footer": {
+    "tag": "Gute Bücher verdienen es, entdeckt zu werden.",
+    "sub": "SCHREIBEN. VERFEINERN. LESER ERREICHEN.",
+    "founded": "Founded by",
+    "rights": "All rights reserved."
+  }
+}
